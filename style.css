@@ -1,0 +1,121 @@
+body{
+    color:#1f1823;
+    font-family: cursive , Arial, Helvetica, sans-serif;
+    line-height: 40px;
+    background-color: #a398a18b;
+    margin: 0;
+}
+h1{
+    background-color: #1f1823;
+    color: #bc8bd1;
+    text-align: center;
+    font-family: cursive , Arial, Helvetica, sans-serif ;
+    padding-bottom: 40px ;
+    padding-top: 40px ;
+    margin: 0;
+}
+nav{
+    background-color: #382b3f;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0;
+}
+nav a {
+    color: #bc8bd1;
+    text-decoration: none;
+    padding : 1rem 2rem ;
+    display: inline-block;
+    font-family: cursive , Arial, Helvetica, sans-serif;
+}
+nav a:hover{
+    background-color: #6f3489;
+    transform: translateY(-3px);
+}
+section{
+    text-align: center;
+    font-size: 25px;
+}
+ul{
+    list-style-position: inside;
+    list-style-type: circle ;
+}
+table { 
+    width: 80%;
+    border-spacing: 2px;
+    text-align: center;
+    margin-left: 10%;
+    border-collapse: collapse;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
+}
+tr { color: black ;
+    background-color:white;    
+}
+thead tr{
+
+    background-color: #5c3273c3;
+
+} 
+td , thead {
+    width: 150px;
+    padding: 15px;
+}
+thead , td , table{
+     border: black solid 1px;
+     border-collapse: collapse;
+}
+.form-box{
+    margin-left: 40%;
+    background-color: #bc8bd1;
+
+    border-radius: 12px;
+    width: 20%;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
+}
+textarea , input {
+    padding: 15px;
+    border: 1px solid black;
+    border-radius: 8px;
+    width: 70%;
+    display: block;
+    box-sizing: border-box;
+    margin-left: 15%;
+    margin-TOP: 30PX;
+}
+
+label{
+    text-align: left;
+}
+
+button {
+    padding: 10px 24px;
+    margin-bottom: 15px;
+    width: 50%;
+    border-radius: 8px;
+    background-color: #fefee16f;
+    font-size: 16px;
+    cursor:pointer;
+}
+@media (max-width: 768px) {
+    nav a {
+        padding: 0.7rem 1rem;
+        width: 100%;
+        text-align: center;
+    }
+    
+    section {
+        padding: 1rem;
+    }
+    
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
+
+footer{
+    text-align: center;
+    background-color: #382b3f;
+    color: #bc8bd1;
+}    
